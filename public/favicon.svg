@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tulip logo">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#dac6ff"/>
+      <stop offset="100%" stop-color="#b58cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#fffafc"/>
+  <path d="M32 11c5 7 11 9 11 19 0 9-6 16-11 23-5-7-11-14-11-23 0-10 6-12 11-19Z" fill="url(#g)"/>
+  <path d="M20 20c4 1 7 4 8 10-5 1-10-1-13-5 1-3 2-4 5-5Zm24 0c-4 1-7 4-8 10 5 1 10-1 13-5-1-3-2-4-5-5Z" fill="#f8edf1"/>
+  <path d="M29 29h6v22h-6z" fill="#c0932d"/>
+</svg>
